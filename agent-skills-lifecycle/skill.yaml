@@ -1,0 +1,5 @@
+name: "agent_skills_lifecycle"
+title: "Agent Skills Lifecycle — Production-Grade Engineering Skills"
+description: "Run the full engineering lifecycle with Addy Osmani's 25 production-grade agent skills: define, plan, build, verify, review, ship — with specialist reviewer personas, reference checklists, and non-negotiable verification gates."
+category: "Work and knowledge"
+include_in_prompt: false

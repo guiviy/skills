@@ -1,0 +1,5 @@
+name: "elephant_goldfish"
+title: "Elephant-Goldfish Model — Design and Review with Fresh Eyes"
+description: "Design with an elephant and review with a goldfish: draft specs with full project context, then have fresh-context reviewers expose unstated assumptions, unclear requirements, and drift between docs and code."
+category: "Work and knowledge"
+include_in_prompt: false

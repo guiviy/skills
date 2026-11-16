@@ -1,0 +1,5 @@
+name: "astryx"
+title: "Astryx — Meta's Agent-Ready Design System"
+description: "Build web UIs with Meta's Astryx design system: 150+ accessible React 19 components, brand-level theming via CSS custom properties, ready-made patterns, and an agent-ready CLI for docs, scaffolding, and themes."
+category: "Work and knowledge"
+include_in_prompt: false

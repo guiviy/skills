@@ -1,0 +1,5 @@
+name: "worktrunk"
+title: "Worktrunk — Git Worktree Management for Parallel AI Agents"
+description: "Manage git worktrees as easily as branches with the wt CLI: create, switch, list, merge and remove worktrees, and run parallel AI agents in isolated directories with hooks, shared build caches, and per-worktree dev servers."
+category: "Work and knowledge"
+include_in_prompt: false
