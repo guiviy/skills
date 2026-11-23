@@ -1,0 +1,5 @@
+name: "chrome_devtools_mcp"
+title: "Chrome DevTools MCP — Browser Debugging for Agents"
+description: "Control and inspect a live Chrome browser from a coding agent: performance traces, LCP, memory leaks, accessibility audits, network and console debugging, screenshots, and Puppeteer automation via MCP or CLI."
+category: "Work and knowledge"
+include_in_prompt: false

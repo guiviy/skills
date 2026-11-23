@@ -1,0 +1,5 @@
+name: "modern_web_guidance"
+title: "Modern Web Guidance — Current Web Best Practices"
+description: "Keep coding agents up to date with the latest web platform: 262 modern features across CSS layout, HTML, JavaScript, performance, forms, accessibility and built-in AI, with safe fallbacks and legacy-scan modernisation."
+category: "Work and knowledge"
+include_in_prompt: false

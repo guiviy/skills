@@ -1,0 +1,5 @@
+name: "last30days_skill"
+title: "Last30Days — Multi-Source Research Synthesis"
+description: "Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and the web, scored by real engagement, and synthesised into one grounded brief."
+category: "Work and knowledge"
+include_in_prompt: false

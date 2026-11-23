@@ -1,0 +1,5 @@
+name: "ffmpeg_skill"
+title: "FFmpeg Skill — Local Video Editor for Coding Agents"
+description: "Edit video locally with 42 typed FFmpeg tools: cut, join, reframe to 9:16, captions and karaoke, silence removal, loudness normalisation, HDR to SDR, and verified platform exports — no cloud, no API keys."
+category: "Work and knowledge"
+include_in_prompt: false

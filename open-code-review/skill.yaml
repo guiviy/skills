@@ -1,0 +1,5 @@
+name: "open_code_review"
+title: "Open Code Review — Deterministic + LLM Code Review"
+description: "Review git diffs, branches and whole files with Alibaba's hybrid code review tool: deterministic file selection, bundling and rule matching plus an LLM agent, with precise line-level comments and built-in security rules."
+category: "Work and knowledge"
+include_in_prompt: false
