@@ -1,0 +1,5 @@
+name: "autoclip"
+title: "AutoClip — 长视频一键剪短视频"
+description: "把播客、访谈、直播回放等长视频自动剪成竖屏短片：找高光、追踪说话人、烧录字幕、生成封面标题和发布文案，本地优先、零订阅，带 MCP 供编码 Agent 调用。"
+category: "Work and knowledge"
+include_in_prompt: false

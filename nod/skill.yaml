@@ -1,0 +1,5 @@
+name: "nod"
+title: "Nod — 开源个人 Agent"
+description: "n8n 出品的开源个人 Agent，自带电脑和浏览器：追发票、退订、会前简报、定期查价，在真实网站上跑腿，动手前先确认；跑在本机，用自选模型，可接 Gmail、日历、Slack、Notion。"
+category: "Work and knowledge"
+include_in_prompt: false

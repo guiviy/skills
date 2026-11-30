@@ -1,0 +1,5 @@
+name: "cli_anything"
+title: "CLI-Anything — 让桌面软件 Agent 可操作"
+description: "给桌面软件自动生成 Agent 原生 CLI 和 SKILL.md：ComfyUI、Kdenlive、OBS、Blender、GIMP、LibreOffice、Zotero 等几十个软件可由编码 Agent 直接操作，通过 CLI-Hub 按需安装。"
+category: "Work and knowledge"
+include_in_prompt: false

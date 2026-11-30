@@ -38,3 +38,8 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | modern-web-guidance | Keep coding agents up to date with the latest web platform: 262 modern features across CSS layout, HTML, JavaScript, performance, forms, accessibility and built-in AI, with safe fallbacks and legacy-scan modernisation. |
 | open-code-review | Review git diffs, branches and whole files with Alibaba's hybrid code review tool: deterministic file selection, bundling and rule matching plus an LLM agent, with precise line-level comments and built-in security rules. |
 | chrome-devtools-mcp | Control and inspect a live Chrome browser from a coding agent: performance traces, LCP, memory leaks, accessibility audits, network and console debugging, screenshots, and Puppeteer automation via MCP or CLI. |
+| autoclip | 把播客、访谈、直播回放等长视频自动剪成竖屏短片：找高光、追踪说话人、烧录字幕、生成封面标题和发布文案，本地优先、零订阅，带 MCP 供编码 Agent 调用。 |
+| diagram-design | 用一句话让 Agent 画出编辑杂志风格的图表：52 种类型，自包含 HTML+SVG 单文件，可套品牌配色字体，可导入 Mermaid/draw.io/Excalidraw/PlantUML 重绘，可导出 PNG/SVG。 |
+| cli-anything | 给桌面软件自动生成 Agent 原生 CLI 和 SKILL.md：ComfyUI、Kdenlive、OBS、Blender、GIMP、LibreOffice、Zotero 等几十个软件可由编码 Agent 直接操作，通过 CLI-Hub 按需安装。 |
+| obsidian-skills | Obsidian 官方 Agent Skills：写 Obsidian Markdown、搭 Bases 轻数据库、画 JSON Canvas 关系图、CLI 与无头同步、defuddle 抽网页成 Markdown、knap 批量渲染模板。 |
+| nod | n8n 出品的开源个人 Agent，自带电脑和浏览器：追发票、退订、会前简报、定期查价，在真实网站上跑腿，动手前先确认；跑在本机，用自选模型，可接 Gmail、日历、Slack、Notion。 |

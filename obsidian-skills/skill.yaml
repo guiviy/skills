@@ -1,0 +1,5 @@
+name: "obsidian_skills"
+title: "Obsidian Skills — 让 Agent 会用 Obsidian"
+description: "Obsidian 官方 Agent Skills：写 Obsidian Markdown、搭 Bases 轻数据库、画 JSON Canvas 关系图、CLI 与无头同步、defuddle 抽网页成 Markdown、knap 批量渲染模板。"
+category: "Work and knowledge"
+include_in_prompt: false

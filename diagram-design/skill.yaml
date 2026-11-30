@@ -1,0 +1,5 @@
+name: "diagram_design"
+title: "Diagram Design — 编辑级图表"
+description: "用一句话让 Agent 画出编辑杂志风格的图表：52 种类型，自包含 HTML+SVG 单文件，可套品牌配色字体，可导入 Mermaid/draw.io/Excalidraw/PlantUML 重绘，可导出 PNG/SVG。"
+category: "Work and knowledge"
+include_in_prompt: false
