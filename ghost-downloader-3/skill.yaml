@@ -1,0 +1,5 @@
+name: "ghost-downloader-3"
+title: "Ghost Downloader 3 — 全协议开源下载器"
+description: "Ghost Downloader 3 是什么、何时值得用、怎么接入：HTTP/种子/FTP/M3U8/DASH/eD2k 全协议开源下载器，有官方安卓版与直播录制，带 ghd 命令行与 aria2 兼容 RPC，可与 MDM 对比选用。"
+category: "Tools and utilities"
+include_in_prompt: false

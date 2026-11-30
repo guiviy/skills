@@ -1,0 +1,5 @@
+name: "opensre"
+title: "OpenSRE — 开源 AI SRE 调查 Agent"
+description: "用 OpenSRE 调查 CI 失败与生产告警：读失败记录和告警、按证据链追根因、出根因报告并可把修复推到 PR 待审；自托管、自有模型、60+ 集成，Public Alpha。"
+category: "Coding and development"
+include_in_prompt: false

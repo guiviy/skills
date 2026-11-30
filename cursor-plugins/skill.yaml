@@ -1,0 +1,5 @@
+name: "cursor-plugins"
+title: "Cursor Plugins — 官方插件规范与市场"
+description: "Cursor 官方插件仓库：插件规范（rules/skills/agents/commands/MCP/hooks 打包）与经人工审核的市场索引，含 cursor-team-kit、thermos 等第一方技能包的安装与自制插件方法。"
+category: "Coding and development"
+include_in_prompt: false

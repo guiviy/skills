@@ -1,0 +1,5 @@
+name: "stitch-skills"
+title: "Stitch Skills — Agent 驱动 Google Stitch 做 UI"
+description: "用 Google Labs 的 Stitch Skills 让编码 Agent 通过 Stitch MCP 生成 UI 界面稿、管理设计系统，并把设计稿转成 React / React Native 代码：16 个技能分设计、构建、工具三个插件。"
+category: "Design and media"
+include_in_prompt: false

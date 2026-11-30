@@ -1,0 +1,5 @@
+name: "hermes-enabler"
+title: "HermesEnabler — 普通 Apple Watch 用 Hermès 表盘"
+description: "HermesEnabler 是什么、何时值得用、怎么接入：在普通 Apple Watch 上启用 Hermès 专属表盘的开源工具，含支持的 watchOS 窗口、Mac/Windows 侧载安装步骤与恢复备份等风险要点。"
+category: "Tools and utilities"
+include_in_prompt: false

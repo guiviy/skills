@@ -1,0 +1,5 @@
+name: "app-store-compliance"
+title: "App Store Compliance — 上架前合规审计"
+description: "提交 App Store / Google Play 前的合规门禁：125 个拒审模式库 + guard 扫描脚本 + 元数据审计 + 按 App 类型分流的检查清单与申诉手册，先把可预防的拒审原因查出来。"
+category: "Coding and development"
+include_in_prompt: false

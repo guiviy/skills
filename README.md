@@ -43,3 +43,18 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | cli-anything | 给桌面软件自动生成 Agent 原生 CLI 和 SKILL.md：ComfyUI、Kdenlive、OBS、Blender、GIMP、LibreOffice、Zotero 等几十个软件可由编码 Agent 直接操作，通过 CLI-Hub 按需安装。 |
 | obsidian-skills | Obsidian 官方 Agent Skills：写 Obsidian Markdown、搭 Bases 轻数据库、画 JSON Canvas 关系图、CLI 与无头同步、defuddle 抽网页成 Markdown、knap 批量渲染模板。 |
 | nod | n8n 出品的开源个人 Agent，自带电脑和浏览器：追发票、退订、会前简报、定期查价，在真实网站上跑腿，动手前先确认；跑在本机，用自选模型，可接 Gmail、日历、Slack、Notion。 |
+| plannotator | 用 Plannotator 在浏览器里可视化评审编码 Agent 的计划、代码 diff 与文档：划词标注（删/插/改/评）、一键把结构化反馈发回 Agent，支持 Claude Code、Codex、OpenCode 等九种 Agent 的 hook 与插件接入。 |
+| stitch-skills | 用 Google Labs 的 Stitch Skills 让编码 Agent 通过 Stitch MCP 生成 UI 界面稿、管理设计系统，并把设计稿转成 React / React Native 代码：16 个技能分设计、构建、工具三个插件。 |
+| claude-trading-skills | 个人投资者的交易流程工具箱：74 个技能（CANSLIM/VCP 选股、市场宽度、仓位计算、下单前纪律门、回测、交易日志）加 5 条编排工作流，结构化复盘与风控，不下单、不荐股。 |
+| minimind | 用 MiniMind 在单张个人 GPU 上约 2 小时从零训练 64M 参数小语言模型：原生 PyTorch 手写完整流水线，覆盖 Tokenizer、预训练、SFT、LoRA、DPO、PPO/GRPO、蒸馏与工具调用，教学向。 |
+| cursor-plugins | Cursor 官方插件仓库：插件规范（rules/skills/agents/commands/MCP/hooks 打包）与经人工审核的市场索引，含 cursor-team-kit、thermos 等第一方技能包的安装与自制插件方法。 |
+| firecrawl | 用 Firecrawl 把网站抓成干净 Markdown 或结构化 JSON：scrape/crawl/map/search/agent 端点、JS 渲染与 PDF 解析，云端、本地二进制（可作 MCP 接入 Agent）与 Docker 自托管三种形态。 |
+| app-store-compliance | 提交 App Store / Google Play 前的合规门禁：125 个拒审模式库 + guard 扫描脚本 + 元数据审计 + 按 App 类型分流的检查清单与申诉手册，先把可预防的拒审原因查出来。 |
+| opensre | 用 OpenSRE 调查 CI 失败与生产告警：读失败记录和告警、按证据链追根因、出根因报告并可把修复推到 PR 待审；自托管、自有模型、60+ 集成，Public Alpha。 |
+| affine | AFFiNE 是什么、何时值得用、怎么接入：文档+无限白板+数据库融在同一画布、本地优先可自托管的 Notion/Miro 开源替代，含云端、桌面端、Docker 自托管与 BlockSuite 嵌入四条路线及许可证分层提醒。 |
+| ghost-downloader-3 | Ghost Downloader 3 是什么、何时值得用、怎么接入：HTTP/种子/FTP/M3U8/DASH/eD2k 全协议开源下载器，有官方安卓版与直播录制，带 ghd 命令行与 aria2 兼容 RPC，可与 MDM 对比选用。 |
+| ag-ui | 用 AG-UI 协议把 AI Agent 接进前端应用：RunAgentInput 启动运行、31 种类型化事件流式回传文本/工具调用/状态/审批中断，TS/Python/.NET SDK，与 MCP、A2A 分工互补。 |
+| hermes-enabler | HermesEnabler 是什么、何时值得用、怎么接入：在普通 Apple Watch 上启用 Hermès 专属表盘的开源工具，含支持的 watchOS 窗口、Mac/Windows 侧载安装步骤与恢复备份等风险要点。 |
+| sure | Sure 是什么、何时值得用、怎么接入：Maybe Finance 的社区分支，自托管的个人财务总览（账户、流水、预算、净资产、投资），含 Docker Compose 部署步骤与 SECRET_KEY_BASE 等关键运维要点。 |
+| univer | Univer 是什么、何时值得用、怎么接入：在自有产品里嵌入 Excel 级表格/文档/幻灯片的开源 SDK，插件架构 + Canvas 渲染 + Facade API，浏览器与 Node 无头双端，含 Preset/Plugin 两种接入与 Pro 付费边界。 |
+| claude-bughunter | 漏洞赏金与外部红队的 Claude Code 技能包：85 技能 + 16 命令，681 个公开披露报告模式归纳为 24 个漏洞类别，含方法论、企业外围攻击矩阵、提交前 7 问验证门与报告规范；仅限自有或书面授权目标，用户 2026-11-30 明确要求补学。 |

@@ -1,0 +1,5 @@
+name: "claude-trading-skills"
+title: "Claude Trading Skills — 交易流程技能包"
+description: "个人投资者的交易流程工具箱：74 个技能（CANSLIM/VCP 选股、市场宽度、仓位计算、下单前纪律门、回测、交易日志）加 5 条编排工作流，结构化复盘与风控，不下单、不荐股。"
+category: "Finance and business"
+include_in_prompt: false

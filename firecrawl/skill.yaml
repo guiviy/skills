@@ -1,0 +1,5 @@
+name: "firecrawl"
+title: "Firecrawl — 网页转 LLM 干净数据"
+description: "用 Firecrawl 把网站抓成干净 Markdown 或结构化 JSON：scrape/crawl/map/search/agent 端点、JS 渲染与 PDF 解析，云端、本地二进制（可作 MCP 接入 Agent）与 Docker 自托管三种形态。"
+category: "Data and research"
+include_in_prompt: false

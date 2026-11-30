@@ -1,0 +1,5 @@
+name: "claude-bughunter"
+title: "Claude-BugHunter — 授权漏洞挖掘技能包"
+description: "漏洞赏金与外部红队的 Claude Code 技能包：85 技能 + 16 命令，681 个公开披露报告模式归纳为 24 个漏洞类别，含方法论、企业外围攻击矩阵、提交前 7 问验证门与报告规范；仅限自有或书面授权目标，用户 2026-11-30 明确要求补学。"
+category: "Security"
+include_in_prompt: false

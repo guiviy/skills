@@ -1,0 +1,5 @@
+name: "minimind"
+title: "MiniMind — 从零训 64M 小模型教学项目"
+description: "用 MiniMind 在单张个人 GPU 上约 2 小时从零训练 64M 参数小语言模型：原生 PyTorch 手写完整流水线，覆盖 Tokenizer、预训练、SFT、LoRA、DPO、PPO/GRPO、蒸馏与工具调用，教学向。"
+category: "AI and models"
+include_in_prompt: false

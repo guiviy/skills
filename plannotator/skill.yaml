@@ -1,0 +1,5 @@
+name: "plannotator"
+title: "Plannotator — Agent 计划与代码可视化评审"
+description: "用 Plannotator 在浏览器里可视化评审编码 Agent 的计划、代码 diff 与文档：划词标注（删/插/改/评）、一键把结构化反馈发回 Agent，支持 Claude Code、Codex、OpenCode 等九种 Agent 的 hook 与插件接入。"
+category: "Coding and development"
+include_in_prompt: false

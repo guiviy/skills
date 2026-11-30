@@ -1,0 +1,5 @@
+name: "affine"
+title: "AFFiNE — 开源本地优先知识工作区"
+description: "AFFiNE 是什么、何时值得用、怎么接入：文档+无限白板+数据库融在同一画布、本地优先可自托管的 Notion/Miro 开源替代，含云端、桌面端、Docker 自托管与 BlockSuite 嵌入四条路线及许可证分层提醒。"
+category: "Work and knowledge"
+include_in_prompt: false

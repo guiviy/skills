@@ -1,0 +1,5 @@
+name: "ag-ui"
+title: "AG-UI — Agent-用户交互协议"
+description: "用 AG-UI 协议把 AI Agent 接进前端应用：RunAgentInput 启动运行、31 种类型化事件流式回传文本/工具调用/状态/审批中断，TS/Python/.NET SDK，与 MCP、A2A 分工互补。"
+category: "AI and models"
+include_in_prompt: false

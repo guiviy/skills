@@ -1,0 +1,5 @@
+name: "univer"
+title: "Univer — 可嵌入的开源 Office SDK"
+description: "Univer 是什么、何时值得用、怎么接入：在自有产品里嵌入 Excel 级表格/文档/幻灯片的开源 SDK，插件架构 + Canvas 渲染 + Facade API，浏览器与 Node 无头双端，含 Preset/Plugin 两种接入与 Pro 付费边界。"
+category: "Coding and development"
+include_in_prompt: false

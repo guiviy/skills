@@ -1,0 +1,5 @@
+name: "sure"
+title: "Sure — 自托管开源个人财务 App"
+description: "Sure 是什么、何时值得用、怎么接入：Maybe Finance 的社区分支，自托管的个人财务总览（账户、流水、预算、净资产、投资），含 Docker Compose 部署步骤与 SECRET_KEY_BASE 等关键运维要点。"
+category: "Finance and business"
+include_in_prompt: false
