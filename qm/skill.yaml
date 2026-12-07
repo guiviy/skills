@@ -1,0 +1,5 @@
+name: "qm"
+title: "QM — 团队用的多人 Agent 中枢（Slack + Web）"
+description: "Y Combinator 的开源自托管团队常驻 Agent 系统：在 Slack 与 Web 上为整个团队服务，人人有独立工作区与记忆，用自己的云、模型与 key，含定时任务、共享技能与三档安全姿态。"
+category: "Work and knowledge"
+include_in_prompt: false

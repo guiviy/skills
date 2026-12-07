@@ -1,0 +1,5 @@
+name: "formal_math"
+title: "Formal Math — Anthropic 的 Lean 4 机器验证数学证明集"
+description: "Anthropic 公开的六个重大数学结果的 Lean 4 机器验证证明：黎曼 zeta 零点、3SUM/APSP、ETH 反驳、VP≠VNP、格问题、不变子空间问题，含 Palomar Challenge/Solution 结构与 Comparator 验证流程。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -58,3 +58,9 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | sure | Sure 是什么、何时值得用、怎么接入：Maybe Finance 的社区分支，自托管的个人财务总览（账户、流水、预算、净资产、投资），含 Docker Compose 部署步骤与 SECRET_KEY_BASE 等关键运维要点。 |
 | univer | Univer 是什么、何时值得用、怎么接入：在自有产品里嵌入 Excel 级表格/文档/幻灯片的开源 SDK，插件架构 + Canvas 渲染 + Facade API，浏览器与 Node 无头双端，含 Preset/Plugin 两种接入与 Pro 付费边界。 |
 | claude-bughunter | 漏洞赏金与外部红队的 Claude Code 技能包：85 技能 + 16 命令，681 个公开披露报告模式归纳为 24 个漏洞类别，含方法论、企业外围攻击矩阵、提交前 7 问验证门与报告规范；仅限自有或书面授权目标，用户 2026-11-30 明确要求补学。 |
+| formal-math | Anthropic 公开的六个重大数学结果的 Lean 4 机器验证证明：黎曼 zeta 零点、3SUM/APSP、ETH 反驳、VP≠VNP、格问题、不变子空间问题，含 Palomar Challenge/Solution 结构与 Comparator 验证流程。 |
+| awesome-design-md | VoltAgent 的品牌设计系统精选集：把 Linear、Stripe 等流行品牌的 DESIGN.md 丢进项目根目录，让编码 Agent 按真实品牌的颜色、字体、间距与组件规范生成风格一致的界面。 |
+| heretic | 不用训练就能改本地开源权重模型的行为：去审查、去废话、去谄媚等，权重空间消融 + 评分器插件 + 可复现的 Grimoire 清单；项目已于 2026-11-28 归档。 |
+| openui | 让 LLM 的回答渲染成实时界面的开源框架：OpenUI Lang 流式 UI 语言、React/Vue/Svelte/Angular 渲染器、官方 Agent 技能与 Gateway 推理，支持聊天助手、Copilot 与实时仪表盘。 |
+| crossdesk | 开源的 TeamViewer/AnyDesk 替代：Windows/macOS/Linux 远程控制，浏览器、手机与终端都可当控制端，局域网 Direct IP 直连、可自托管、DeskHub 多桌面墙与 MCP Agent 操作。 |
+| qm | Y Combinator 的开源自托管团队常驻 Agent 系统：在 Slack 与 Web 上为整个团队服务，人人有独立工作区与记忆，用自己的云、模型与 key，含定时任务、共享技能与三档安全姿态。 |

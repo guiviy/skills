@@ -1,0 +1,5 @@
+name: "openui"
+title: "OpenUI — 生成式 UI 的开放标准"
+description: "让 LLM 的回答渲染成实时界面的开源框架：OpenUI Lang 流式 UI 语言、React/Vue/Svelte/Angular 渲染器、官方 Agent 技能与 Gateway 推理，支持聊天助手、Copilot 与实时仪表盘。"
+category: "Work and knowledge"
+include_in_prompt: false

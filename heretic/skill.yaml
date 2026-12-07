@@ -1,0 +1,5 @@
+name: "heretic"
+title: "Heretic — 免训练修改本地大模型的行为"
+description: "不用训练就能改本地开源权重模型的行为：去审查、去废话、去谄媚等，权重空间消融 + 评分器插件 + 可复现的 Grimoire 清单；项目已于 2026-11-28 归档。"
+category: "Work and knowledge"
+include_in_prompt: false

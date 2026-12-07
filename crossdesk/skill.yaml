@@ -1,0 +1,5 @@
+name: "crossdesk"
+title: "CrossDesk — 轻量开源跨平台远程桌面"
+description: "开源的 TeamViewer/AnyDesk 替代：Windows/macOS/Linux 远程控制，浏览器、手机与终端都可当控制端，局域网 Direct IP 直连、可自托管、DeskHub 多桌面墙与 MCP Agent 操作。"
+category: "Work and knowledge"
+include_in_prompt: false

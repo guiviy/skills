@@ -1,0 +1,5 @@
+name: "awesome_design_md"
+title: "awesome-design-md — 用品牌 DESIGN.md 让 Agent 生成一致的 UI"
+description: "VoltAgent 的品牌设计系统精选集：把 Linear、Stripe 等流行品牌的 DESIGN.md 丢进项目根目录，让编码 Agent 按真实品牌的颜色、字体、间距与组件规范生成风格一致的界面。"
+category: "Work and knowledge"
+include_in_prompt: false
