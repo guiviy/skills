@@ -1,0 +1,5 @@
+name: "homeline-residential-exit"
+title: "Homeline — VPS 家宽出口（VPN Gate 网关转 VLESS）"
+description: "在自己的 VPS 上用 VPN Gate 志愿者节点搭家宽出口：一个入口端口、一份多国订阅、按 UUID 分流到各国本机 SOCKS，Mihomo OpenVPN 热备池自动换节点，出口为志愿者住宅 IP，可供 v2rayNG 等 Xray 客户端使用。前提是先有一台支持 TUN/Docker 的 VPS。"
+category: "Work and knowledge"
+include_in_prompt: false

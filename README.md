@@ -71,3 +71,4 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | ui-ux-pro-max | 按行业推理生成整套设计系统：80 种 UI 风格、194 套配色、74 组字体搭配、141 条 UX 准则、22 个技术栈准则，可持久化 MASTER.md 与 tokens。 |
 | muse-grok-x-search | 经 Grok Build CLI 的 x_search 查 X 公开讨论，只读研究；需 SuperGrok/X Premium 订阅或 XAI_API_KEY，且必须停留 1.x CLI。 |
 | nuwa-skill | 把高手思维蒸馏成可运行 Skill：先验快照、六路采集与封存、招式/心智模型/案例卡提炼、双臂对照验证；只写增量、引语必查原文。 |
+| homeline-residential-exit | 在自己的 VPS 上把 VPN Gate 志愿者家宽转成 VLESS 入口：一个端口、一份多国订阅、按 UUID 分流、Mihomo OpenVPN 热备池自动换节点，供 v2rayNG 使用；需先有支持 TUN/Docker 的 VPS。 |
