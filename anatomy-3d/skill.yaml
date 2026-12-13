@@ -1,0 +1,5 @@
+name: "anatomy-3d"
+title: "Anatomy — 等距机械/系统讲解图 Agent 技能"
+description: "Use wheresryan22/anatomy, an agent skill that builds detailed interactive isometric illustrations of machines and systems (SVG, optional WebGL shaders, beta 3D), captured as explainer segments for short videos."
+category: "Video creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "blender"
+title: "Blender — 免费开源 3D 建模/动画/渲染（重型，只记录不装）"
+description: "Use Blender for true 3D product shots, exploded views, camera moves and VFX plates rendered as image sequences for short videos; heavyweight GPL software, documented here but not installed."
+category: "Video creation"
+include_in_prompt: false

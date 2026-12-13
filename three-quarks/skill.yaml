@@ -1,0 +1,5 @@
+name: "three-quarks"
+title: "three.quarks — Three.js 粒子与 VFX 引擎"
+description: "Create particle VFX (fire, sparks, magic trails, explosions) for Three.js with three.quarks, using its visual editor or code, and render deterministic effect segments for short videos."
+category: "Video creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "muselink"
+title: "MuseLink — 本机文件桥的原理与权限风险（未安装）"
+description: "Aenvo/MuseLink 原理型技能：本地桌面应用经 Muse 自定义连接器把已授权文件夹（及可选沙箱命令）开放给 Muse 的架构与权限边界；只学原理与风险、不安装不连接，含落到视频素材/本地渲染工作流的启用门槛与最小授权原则。"
+category: "Work and knowledge"
+include_in_prompt: false

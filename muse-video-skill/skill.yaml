@@ -1,0 +1,5 @@
+name: "muse-video-skill"
+title: "Muse Video 虚拟剧组前期策划（剧本/分镜/美术）"
+description: "开拍前策划引擎：六角色虚拟剧组（导演/编剧/摄影/美术/特效/声音）× 38 案例技法库 × 8+1 阶段管线与质量门，产出剧本、6/9 宫格分镜、美术方向和下游模型调用指令；只策划不渲染，已裁剪为适配 Muse 直出 10 秒镜头的轻量用法。"
+category: "Work and knowledge"
+include_in_prompt: false

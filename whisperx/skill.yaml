@@ -1,0 +1,5 @@
+name: "whisperx"
+title: "WhisperX — 词级字幕时间轴"
+description: "用 WhisperX 做快速转写、wav2vec2 强制对齐和说话人分离，产出词级时间戳供卡拉 OK 字幕与对白同步；含中文对齐、8GB 显存取舍和已知台词校对流程，未安装。"
+category: "Work and knowledge"
+include_in_prompt: false

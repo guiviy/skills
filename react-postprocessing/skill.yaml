@@ -1,0 +1,5 @@
+name: "react-postprocessing"
+title: "react-postprocessing — R3F 后期特效链（Bloom/景深/噪点）"
+description: "Add cinematic post-processing (Bloom, DepthOfField, Noise, Vignette, glitch and more) to react-three-fiber scenes with @react-three/postprocessing when rendering 3D segments for short videos."
+category: "Video creation"
+include_in_prompt: false

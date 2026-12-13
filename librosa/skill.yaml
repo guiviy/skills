@@ -1,0 +1,5 @@
+name: "librosa"
+title: "librosa — 鼓点与卡点分析"
+description: "用 librosa 分析配乐的 BPM、节拍点和起音点，输出时间戳供短视频切镜卡点与转场对齐；含半速/倍速误判、重拍相位等坑及与 ffmpeg/Remotion 的衔接，未安装。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "motion"
+title: "Motion — React/JS/Vue 动效库（原 Framer Motion）"
+description: "Use Motion (motiondivision/motion) for spring, layout, gesture and scroll-linked web animation, and drive it frame-by-frame to render title cards and UI motion segments for short videos."
+category: "Video creation"
+include_in_prompt: false

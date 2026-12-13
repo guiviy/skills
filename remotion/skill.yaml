@@ -1,0 +1,5 @@
+name: "remotion"
+title: "Remotion — React 程序化出片框架"
+description: "用 Remotion 本体以 React 组件逐帧生成/组装视频：模板化字卡、字幕、转场和批量变体渲染；含与 Remotion Skills、HyperFrames 的分工及个人免费/公司付费的商用授权边界，未安装。"
+category: "Work and knowledge"
+include_in_prompt: false

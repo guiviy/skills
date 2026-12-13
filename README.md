@@ -72,3 +72,29 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | muse-grok-x-search | 经 Grok Build CLI 的 x_search 查 X 公开讨论，只读研究；需 SuperGrok/X Premium 订阅或 XAI_API_KEY，且必须停留 1.x CLI。 |
 | nuwa-skill | 把高手思维蒸馏成可运行 Skill：先验快照、六路采集与封存、招式/心智模型/案例卡提炼、双臂对照验证；只写增量、引语必查原文。 |
 | homeline-residential-exit | 在自己的 VPS 上把 VPN Gate 志愿者家宽转成 VLESS 入口：一个端口、一份多国订阅、按 UUID 分流、Mihomo OpenVPN 热备池自动换节点，供 v2rayNG 使用；需先有支持 TUN/Docker 的 VPS。 |
+| muse-skills-collection | muse-skill-collection/muse-skills-collection 索引型技能：293 个由 Claude 技能转换的 Muse 技能分 10 个主题包（Releases zip），只按需挑单个审查导入、绝不整包导入；含与视频工作流相关的包、许可证雷区与批量导入风险审查清单。 |
+| muselink | Aenvo/MuseLink 原理型技能：本地桌面应用经 Muse 自定义连接器把已授权文件夹（及可选沙箱命令）开放给 Muse 的架构与权限边界；只学原理与风险、不安装不连接，含落到视频素材/本地渲染工作流的启用门槛与最小授权原则。 |
+| awesome-muse-skills | aicodedecode/awesome-muse-skills 索引型技能：901 个原创 + 数千个导入技能的社区目录（网站可搜、skills.json 机器索引），只当检索入口按需挑单个审查；含数量口径不一致的提醒、与 293 打包集合的区别，及落到视频工作流的挑法。 |
+| muse-animated-short-film | 在 Muse 内把一个想法做成完整动画短片的八步管线：定长定画幅、角色表锁人、story bible、match-cut 关键帧链 K1..K(N+1)、每场一条 mega prompt、逐场生成、旁白、ffmpeg 组装；已对齐单条 10 秒、每轮 6 条、1280×720 与 concat filter 重编码拼接。 |
+| stickman-video-director | 火柴人故事短片生产法：A 模型引擎分场直出 / B 代码引擎分层动画打样，16 种画风、四段式固定块提示词防漂移、爆款 5 拍脚本、配音定版节奏、抽帧验收返修；含上游 kaomei 与本 fork 的版本差、画风名权利提醒，及与 Muse 10 秒直出的适配。 |
+| muse-video-skill | 开拍前策划引擎：六角色虚拟剧组（导演/编剧/摄影/美术/特效/声音）× 38 案例技法库 × 8+1 阶段管线与质量门，产出剧本、6/9 宫格分镜、美术方向和下游模型调用指令；只策划不渲染，已裁剪为适配 Muse 直出 10 秒镜头的轻量用法。 |
+| awesome-muse-video-prompts | imagineVid 可溯源提示词案例库的查法与改写法：按六类生产工作流找带成片证据的案例，抽导演逻辑（机位/节拍/声音/连续性）改写成自己的 10 秒镜头提示词；含 CC BY 4.0 与第三方权利的照抄边界，不搬运提示词原文。 |
+| lottie | Render After Effects/Bodymovin Lottie JSON animations on the web with lottie-web, seek frame-by-frame for deterministic capture, and use them as title cards, stickers and transitions in short videos. |
+| motion | Use Motion (motiondivision/motion) for spring, layout, gesture and scroll-linked web animation, and drive it frame-by-frame to render title cards and UI motion segments for short videos. |
+| motion-design-skill | Apply LottieFiles' motion-design agent skill: Disney's 12 principles adapted for UI, timing/easing tables and choreography checklists, to direct animation before writing GSAP/Motion/CSS code for video segments. |
+| blender | Use Blender for true 3D product shots, exploded views, camera moves and VFX plates rendered as image sequences for short videos; heavyweight GPL software, documented here but not installed. |
+| gsap | Use GSAP timelines and plugins (ScrollTrigger, SplitText, MorphSVG, Flip) for seekable, frame-accurate web animation rendered into title cards, transitions and explainer segments for short videos. |
+| hairline | Use lucasmarkes/hairline's 33 isometric line figures that respond to the pointer, driven programmatically and captured frame-by-frame as minimalist explainer or background motion for short videos. |
+| react-postprocessing | Add cinematic post-processing (Bloom, DepthOfField, Noise, Vignette, glitch and more) to react-three-fiber scenes with @react-three/postprocessing when rendering 3D segments for short videos. |
+| threejs | Build real-time 3D scenes with Three.js (mrdoob/three.js) — product turntables, logo animations, data landscapes — and capture them frame-by-frame as 720p segments for short videos. |
+| anatomy-3d | Use wheresryan22/anatomy, an agent skill that builds detailed interactive isometric illustrations of machines and systems (SVG, optional WebGL shaders, beta 3D), captured as explainer segments for short videos. |
+| three-quarks | Create particle VFX (fire, sparks, magic trails, explosions) for Three.js with three.quarks, using its visual editor or code, and render deterministic effect segments for short videos. |
+| remotion-skills | Install Remotion's official agent skills (remotion-dev/skills: best-practices, create, markup, studio, render, captions and more) so coding agents write correct Remotion code; distinct from the Remotion framework skill itself. |
+| react-three-rapier | Add Rapier rigid-body physics to react-three-fiber scenes with @react-three/rapier — falling, stacking, colliding objects — and capture deterministic physics segments for short videos. |
+| tweakpane | Use Tweakpane's compact GUI to fine-tune animation, particle and 3D scene parameters live before capturing segments, then export presets as JSON for reproducible video renders. |
+| anatomy-reveal | Use annnguyentt/anatomy-reveal-skill to rebuild any physical object as an isometric anatomy figure and render a 10-second exploded-view reveal MP4 (9:16/16:9 etc.) from a photo or just a name. |
+| openverse | 用 Openverse API 检索 CC/公有领域音效、配乐和图片：默认只取 CC0 可商用素材，逐条核对授权与署名，下载后交给 ffmpeg 混音；含商用边界与限流注意事项，未注册账号。 |
+| manim | 用 Manim Community（Python）精确生成公式、图表、示意图、片头字卡和透明叠加层动画，与 AI 实拍感片段拼接；含 1280×720 输出配置、安装前提及与 Remotion/HyperFrames 的分工，未安装。 |
+| whisperx | 用 WhisperX 做快速转写、wav2vec2 强制对齐和说话人分离，产出词级时间戳供卡拉 OK 字幕与对白同步；含中文对齐、8GB 显存取舍和已知台词校对流程，未安装。 |
+| remotion | 用 Remotion 本体以 React 组件逐帧生成/组装视频：模板化字卡、字幕、转场和批量变体渲染；含与 Remotion Skills、HyperFrames 的分工及个人免费/公司付费的商用授权边界，未安装。 |
+| librosa | 用 librosa 分析配乐的 BPM、节拍点和起音点，输出时间戳供短视频切镜卡点与转场对齐；含半速/倍速误判、重拍相位等坑及与 ffmpeg/Remotion 的衔接，未安装。 |

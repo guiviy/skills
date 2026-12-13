@@ -1,0 +1,5 @@
+name: "manim"
+title: "Manim — 程序化讲解动画"
+description: "用 Manim Community（Python）精确生成公式、图表、示意图、片头字卡和透明叠加层动画，与 AI 实拍感片段拼接；含 1280×720 输出配置、安装前提及与 Remotion/HyperFrames 的分工，未安装。"
+category: "Work and knowledge"
+include_in_prompt: false

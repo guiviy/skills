@@ -1,0 +1,5 @@
+name: "motion-design-skill"
+title: "Motion Design Skill — 迪士尼 12 法则动效导演技能"
+description: "Apply LottieFiles' motion-design agent skill: Disney's 12 principles adapted for UI, timing/easing tables and choreography checklists, to direct animation before writing GSAP/Motion/CSS code for video segments."
+category: "Video creation"
+include_in_prompt: false

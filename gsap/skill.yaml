@@ -1,0 +1,5 @@
+name: "gsap"
+title: "GSAP — 高性能 JS 动效与时间线（现全免费含插件）"
+description: "Use GSAP timelines and plugins (ScrollTrigger, SplitText, MorphSVG, Flip) for seekable, frame-accurate web animation rendered into title cards, transitions and explainer segments for short videos."
+category: "Video creation"
+include_in_prompt: false

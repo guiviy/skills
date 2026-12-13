@@ -1,0 +1,5 @@
+name: "hairline"
+title: "hairline — 等距线稿图（指针响应）React/DOM 组件"
+description: "Use lucasmarkes/hairline's 33 isometric line figures that respond to the pointer, driven programmatically and captured frame-by-frame as minimalist explainer or background motion for short videos."
+category: "Video creation"
+include_in_prompt: false

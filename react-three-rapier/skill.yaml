@@ -1,0 +1,5 @@
+name: "react-three-rapier"
+title: "react-three-rapier — R3F 刚体物理（Rapier WASM）"
+description: "Add Rapier rigid-body physics to react-three-fiber scenes with @react-three/rapier — falling, stacking, colliding objects — and capture deterministic physics segments for short videos."
+category: "Video creation"
+include_in_prompt: false

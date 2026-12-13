@@ -1,0 +1,5 @@
+name: "openverse"
+title: "Openverse — 免费 CC 音效与配乐检索"
+description: "用 Openverse API 检索 CC/公有领域音效、配乐和图片：默认只取 CC0 可商用素材，逐条核对授权与署名，下载后交给 ffmpeg 混音；含商用边界与限流注意事项，未注册账号。"
+category: "Work and knowledge"
+include_in_prompt: false

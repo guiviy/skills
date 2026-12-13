@@ -1,0 +1,5 @@
+name: "threejs"
+title: "Three.js — 网页 3D 引擎（WebGL/WebGPU）"
+description: "Build real-time 3D scenes with Three.js (mrdoob/three.js) — product turntables, logo animations, data landscapes — and capture them frame-by-frame as 720p segments for short videos."
+category: "Video creation"
+include_in_prompt: false

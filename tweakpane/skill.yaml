@@ -1,0 +1,5 @@
+name: "tweakpane"
+title: "Tweakpane — 参数调校面板（动效/3D 调参神器）"
+description: "Use Tweakpane's compact GUI to fine-tune animation, particle and 3D scene parameters live before capturing segments, then export presets as JSON for reproducible video renders."
+category: "Video creation"
+include_in_prompt: false

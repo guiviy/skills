@@ -1,0 +1,5 @@
+name: "muse-animated-short-film"
+title: "Muse 动画短片八步全流程（角色表→关键帧→成片）"
+description: "在 Muse 内把一个想法做成完整动画短片的八步管线：定长定画幅、角色表锁人、story bible、match-cut 关键帧链 K1..K(N+1)、每场一条 mega prompt、逐场生成、旁白、ffmpeg 组装；已对齐单条 10 秒、每轮 6 条、1280×720 与 concat filter 重编码拼接。"
+category: "Work and knowledge"
+include_in_prompt: false

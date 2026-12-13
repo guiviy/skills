@@ -1,0 +1,5 @@
+name: "stickman-video-director"
+title: "火柴人视频导演（双引擎 16 画风分场生产）"
+description: "火柴人故事短片生产法：A 模型引擎分场直出 / B 代码引擎分层动画打样，16 种画风、四段式固定块提示词防漂移、爆款 5 拍脚本、配音定版节奏、抽帧验收返修；含上游 kaomei 与本 fork 的版本差、画风名权利提醒，及与 Muse 10 秒直出的适配。"
+category: "Work and knowledge"
+include_in_prompt: false

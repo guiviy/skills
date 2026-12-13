@@ -1,0 +1,5 @@
+name: "muse-skills-collection"
+title: "Muse Skills Collection — 293 技能打包的索引与审查法"
+description: "muse-skill-collection/muse-skills-collection 索引型技能：293 个由 Claude 技能转换的 Muse 技能分 10 个主题包（Releases zip），只按需挑单个审查导入、绝不整包导入；含与视频工作流相关的包、许可证雷区与批量导入风险审查清单。"
+category: "Work and knowledge"
+include_in_prompt: false

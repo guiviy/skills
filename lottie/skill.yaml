@@ -1,0 +1,5 @@
+name: "lottie"
+title: "Lottie (lottie-web) — AE 动效 JSON 网页渲染"
+description: "Render After Effects/Bodymovin Lottie JSON animations on the web with lottie-web, seek frame-by-frame for deterministic capture, and use them as title cards, stickers and transitions in short videos."
+category: "Video creation"
+include_in_prompt: false

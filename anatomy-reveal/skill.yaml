@@ -1,0 +1,5 @@
+name: "anatomy-reveal"
+title: "Anatomy Reveal — 产品爆炸拆解图与揭晓短片 Agent 技能"
+description: "Use annnguyentt/anatomy-reveal-skill to rebuild any physical object as an isometric anatomy figure and render a 10-second exploded-view reveal MP4 (9:16/16:9 etc.) from a photo or just a name."
+category: "Video creation"
+include_in_prompt: false

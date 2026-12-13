@@ -1,0 +1,5 @@
+name: "remotion-skills"
+title: "Remotion Skills — 官方 Agent 技能包（与 Remotion 本体分工）"
+description: "Install Remotion's official agent skills (remotion-dev/skills: best-practices, create, markup, studio, render, captions and more) so coding agents write correct Remotion code; distinct from the Remotion framework skill itself."
+category: "Video creation"
+include_in_prompt: false
