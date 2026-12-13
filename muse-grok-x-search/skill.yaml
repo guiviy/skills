@@ -1,0 +1,5 @@
+name: "muse-grok-x-search"
+title: "Grok X 搜索 — 查 X 讨论热点"
+description: "经 Grok Build CLI 的 x_search 查 X 公开讨论、引用与回复，只读研究；需 SuperGrok/X Premium 订阅或 XAI_API_KEY，且必须停留 1.x CLI（2.x unified 版 X 搜索不可用）。含设备码登录与只读提示词规范，未安装未登录。"
+category: "Work and knowledge"
+include_in_prompt: false

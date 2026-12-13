@@ -1,0 +1,5 @@
+name: "muse-video-prompt-skill"
+title: "Muse 内置视频六段式与拼长片"
+description: "Muse 内置视频实战闭环：六段式提示词模板（时长画幅/人物/场景/节拍/镜头/声音限制）、snapshot 接续多段拼长片、逐段抽帧验证与案例卡沉淀；含锁脸弱等诚实边界，并对齐单条 10 秒、每轮 6 条的现有限制。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "muse-skills"
+title: "Muse 300 中文生活技能库"
+description: "jasonbitsmith 的 300 条中文生活配方索引：京东保价、12306 候补盯守、支付宝账单分类、快递异常提醒等 15 类场景，每条痛点+三步+边界；含直连/中转/本人动手三档分法与 Cookie 粘贴等危险做法的纠正。"
+category: "Work and knowledge"
+include_in_prompt: false

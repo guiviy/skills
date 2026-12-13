@@ -1,0 +1,5 @@
+name: "parallel-mcp"
+title: "Parallel MCP — 免 Key 联网搜索与批量读页"
+description: "用 Parallel 官方 MCP 端点给 Agent 加联网能力：web_search 搜索、web_fetch 一次读 20 页、web_decisions 带引用判断、image_search 搜图，免注册免 Key（限速较低）；web_research 深度研究需登录或 Key。含工具选择、配置与隐私边界，未实际接入。"
+category: "Work and knowledge"
+include_in_prompt: false

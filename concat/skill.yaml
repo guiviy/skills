@@ -1,0 +1,5 @@
+name: "concat"
+title: "Concat — 开源本地视频编辑器（带 MCP）"
+description: "免费开源跨平台时间线编辑器：全本地、无水印无账号，自动字幕、人声分离、TTS 与声音克隆、抠像、关键帧、4K 导出；内带 MCP 服务器供 Agent 建项目剪辑导出。含与 ffmpeg-skill、autoclip 的分工，未安装。"
+category: "Work and knowledge"
+include_in_prompt: false

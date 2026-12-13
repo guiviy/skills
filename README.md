@@ -64,3 +64,10 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | openui | 让 LLM 的回答渲染成实时界面的开源框架：OpenUI Lang 流式 UI 语言、React/Vue/Svelte/Angular 渲染器、官方 Agent 技能与 Gateway 推理，支持聊天助手、Copilot 与实时仪表盘。 |
 | crossdesk | 开源的 TeamViewer/AnyDesk 替代：Windows/macOS/Linux 远程控制，浏览器、手机与终端都可当控制端，局域网 Direct IP 直连、可自托管、DeskHub 多桌面墙与 MCP Agent 操作。 |
 | qm | Y Combinator 的开源自托管团队常驻 Agent 系统：在 Slack 与 Web 上为整个团队服务，人人有独立工作区与记忆，用自己的云、模型与 key，含定时任务、共享技能与三档安全姿态。 |
+| parallel-mcp | 用 Parallel 官方 MCP 端点给 Agent 加联网能力：web_search 搜索、web_fetch 一次读 20 页、web_decisions 带引用判断、image_search 搜图，免注册免 Key（限速较低）；web_research 深度研究需登录或 Key。 |
+| muse-skills | 300 条中文生活配方索引：京东保价、12306 候补盯守、支付宝账单分类、快递异常提醒等 15 类场景，每条痛点+三步+边界；含直连/中转/本人动手三档分法。 |
+| muse-video-prompt-skill | Muse 内置视频实战闭环：六段式提示词模板、snapshot 接续多段拼长片、逐段抽帧验证与案例卡沉淀；含锁脸弱等诚实边界。 |
+| concat | 免费开源跨平台时间线编辑器：全本地、无水印无账号，自动字幕、人声分离、TTS 与声音克隆、抠像、关键帧、4K 导出；内带 MCP 供 Agent 剪辑。 |
+| ui-ux-pro-max | 按行业推理生成整套设计系统：80 种 UI 风格、194 套配色、74 组字体搭配、141 条 UX 准则、22 个技术栈准则，可持久化 MASTER.md 与 tokens。 |
+| muse-grok-x-search | 经 Grok Build CLI 的 x_search 查 X 公开讨论，只读研究；需 SuperGrok/X Premium 订阅或 XAI_API_KEY，且必须停留 1.x CLI。 |
+| nuwa-skill | 把高手思维蒸馏成可运行 Skill：先验快照、六路采集与封存、招式/心智模型/案例卡提炼、双臂对照验证；只写增量、引语必查原文。 |

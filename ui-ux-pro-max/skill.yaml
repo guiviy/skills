@@ -1,0 +1,5 @@
+name: "ui-ux-pro-max"
+title: "UI/UX Pro Max — 设计系统生成"
+description: "按行业推理生成整套设计系统：80 种 UI 风格、194 套配色、74 组字体搭配、141 条 UX 准则、22 个技术栈准则，search.py 生成系统并持久化 MASTER.md 与 tokens；含与 hallmark、impeccable、awesome-design-md 的区别。"
+category: "Work and knowledge"
+include_in_prompt: false
