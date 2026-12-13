@@ -1,0 +1,5 @@
+name: "openai-netlify-deploy"
+title: "OpenAI Netlify Deploy 部署流程（未启用）"
+description: "OpenAI 官方 netlify-deploy 提炼：npx netlify CLI 查登录、按 Git remote 链接或新建站点、preview 优先部署与 netlify.toml 规范；无 Netlify 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。"
+category: "Deployment"
+include_in_prompt: false

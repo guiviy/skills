@@ -1,0 +1,5 @@
+name: "openai-figma-implement-design"
+title: "OpenAI Figma Implement Design — 设计稿转代码流程（Muse 适配）"
+description: "Figma-to-code workflow from OpenAI's figma-implement-design skill (design context, screenshot, assets, token mapping, 1:1 validation), mapped to Muse without a Figma connector: browser/public-API boundaries and manual export fallbacks."
+category: "Design"
+include_in_prompt: false

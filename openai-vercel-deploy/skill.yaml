@@ -1,0 +1,5 @@
+name: "openai-vercel-deploy"
+title: "OpenAI Vercel Deploy 部署流程（未启用）"
+description: "OpenAI 官方 vercel-deploy 提炼：preview 优先、框架识别、claimable fallback 及其整包上传风险；无 Vercel 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。"
+category: "Deployment"
+include_in_prompt: false

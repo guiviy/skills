@@ -1,0 +1,5 @@
+name: "openai-build-web-apps"
+title: "OpenAI Build Web Apps 建站插件六件套"
+description: "OpenAI plugins 仓 build-web-apps 提炼：生图概念先行+保真验收的前端构建、浏览器 QA 闭环、React 64 条、shadcn、Stripe 路由、Supabase/Postgres 31 条。Muse 侧与 artifact 交付、ui-ux-pro-max、hallmark 分工；npx 拉组件与支付/数据库实操逐项设闸。"
+category: "Development"
+include_in_prompt: false

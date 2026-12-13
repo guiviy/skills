@@ -1,0 +1,5 @@
+name: "openai-render-deploy"
+title: "OpenAI Render Deploy 部署流程（未启用）"
+description: "OpenAI 官方 render-deploy 提炼：分析代码库生成 render.yaml Blueprint 或经 Render MCP 直创服务，含服务类型/运行时/密钥 sync:false 规范；无 Render 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。"
+category: "Deployment"
+include_in_prompt: false

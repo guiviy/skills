@@ -98,3 +98,23 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | whisperx | 用 WhisperX 做快速转写、wav2vec2 强制对齐和说话人分离，产出词级时间戳供卡拉 OK 字幕与对白同步；含中文对齐、8GB 显存取舍和已知台词校对流程，未安装。 |
 | remotion | 用 Remotion 本体以 React 组件逐帧生成/组装视频：模板化字卡、字幕、转场和批量变体渲染；含与 Remotion Skills、HyperFrames 的分工及个人免费/公司付费的商用授权边界，未安装。 |
 | librosa | 用 librosa 分析配乐的 BPM、节拍点和起音点，输出时间戳供短视频切镜卡点与转场对齐；含半速/倍速误判、重拍相位等坑及与 ffmpeg/Remotion 的衔接，未安装。 |
+| openai-build-web-apps | OpenAI plugins 仓 build-web-apps 提炼：生图概念先行+保真验收的前端构建、浏览器 QA 闭环、React 64 条、shadcn、Stripe 路由、Supabase/Postgres 31 条。Muse 侧与 artifact 交付、ui-ux-pro-max、hallmark 分工；npx 拉组件与支付/数据库实操逐项设闸。 |
+| openai-cloudflare-deploy | Cloudflare product selection decision trees from OpenAI's cloudflare-deploy skill, mapped to the existing custom.cloudflare connector and cloudflare_worker_deploy skill. Selection guidance only; deploys go through the existing connector route. |
+| openai-doc | OpenAI 官方 doc 技能（已于 2026-05-01 删除）提炼：python-docx 结构化编辑 + soffice/pdftoppm 渲染逐页检查环；Muse 内映射 documents 技能，已真生成 docx 验收。 |
+| openai-figma | Figma 已迁至 openai/plugins 官方插件包（12 技能 + MCP，Developer Terms/Beta 非开源）；Muse 无连接器，只读/据图实现边界，需用户账号 OAuth 未启用。 |
+| openai-figma-implement-design | Figma-to-code workflow from OpenAI's figma-implement-design skill (design context, screenshot, assets, token mapping, 1:1 validation), mapped to Muse without a Figma connector: browser/public-API boundaries and manual export fallbacks. |
+| openai-gh-address-comments | OpenAI 官方 gh-address-comments 提炼：用 gh CLI GraphQL 拉当前分支 PR 的对话评论/评审/行内线程，编号汇总后由用户挑要修的再动手；Muse 侧读评论走 GitHub 连接器，回复/改代码须用户确认。 |
+| openai-gh-fix-ci | OpenAI 官方 gh-fix-ci 提炼：用 gh 只查 GitHub Actions 失败 check、拉日志摘片段、汇总后出修复计划，用户批准才改代码；外部 CI 只报链接。Muse 侧读 CI 走 GitHub 连接器+本机 gh 脚本，改代码走正常流程须批准。 |
+| openai-linear | Linear 已从 openai/skills 迁至 openai/plugins 的 app-backed MCP 插件（无技能文件）；Muse 无连接器，只读公开信息/本地分析边界，需用户账号 OAuth 未启用。 |
+| openai-netlify-deploy | OpenAI 官方 netlify-deploy 提炼：npx netlify CLI 查登录、按 Git remote 链接或新建站点、preview 优先部署与 netlify.toml 规范；无 Netlify 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。 |
+| openai-notion-meeting-intelligence | OpenAI 官方 notion-meeting-intelligence 提炼：从 Notion 拉上下文、按会议类型选模板、生成议程/pre-read 并补研究；Muse 无 Notion 连接器，等价部分走 meeting_follow_up/knowledge_organization，需账号未启用。 |
+| openai-notion-research-documentation | OpenAI 官方 notion-research-documentation 提炼：在 Notion 内搜索多源、合成带引用的简报/对比/报告（四格式模板+高级搜索+引用规范）。Muse 有 Notion 连接器但用户账号未启用；未启用时只做公开研究+本地成稿，启用须用户 OAuth 授权。 |
+| openai-notion-spec-to-implementation | OpenAI 官方 notion-spec-to-implementation 提炼：把 Notion 规格/PRD 解析为实施计划、1-2 天粒度任务与进度跟踪并互链；Muse 无 Notion 连接器，等价部分走 knowledge_organization+本地计划文件，需账号未启用。 |
+| openai-pdf | Render-first PDF workflow from OpenAI's pdf skill: reportlab generation, pdfplumber/pypdf extraction, Poppler page rendering and visual QA before delivery, mapped to Muse's documents skill. |
+| openai-render-deploy | OpenAI 官方 render-deploy 提炼：分析代码库生成 render.yaml Blueprint 或经 Render MCP 直创服务，含服务类型/运行时/密钥 sync:false 规范；无 Render 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。 |
+| openai-sentry | OpenAI 官方 sentry 提炼：只读查 issue/event、汇总生产错误（curated 版走 Sentry CLI，plugins 版为自带 API 脚本+token）。Muse 无 Sentry 连接器、用户未启用账号，本条作方法存档；不索要 Key、不跑 curl 管道安装、输出脱敏。 |
+| openai-sora | Historical OpenAI Sora skill status (removed; Sora API shut down 2026-09-24) mapped to Muse native video generation under the user's 10s/clip, 6 clips/round, 1280x720 limits. Do not call the Sora API. |
+| openai-speech | OpenAI 官方 speech 技能提炼：TTS 单条/批量、指令增强模板与分场景默认；Muse 内优先 spoken_audio/VoiceStudio，原 OpenAI API 路径需用户自备 Key 未启用。 |
+| openai-spreadsheet | OpenAI 官方 spreadsheet 技能已于 2026-04-16 从 openai/skills 移除、plugins 仓无同名继任；本条为移除前版提炼：openpyxl/pandas 分工、公式纪律、重算缓存与视觉复核、颜色与金融版式约定。Muse 侧主走 documents 技能，本条作补充清单。 |
+| openai-transcribe | Audio transcription with optional diarization from OpenAI's transcribe skill (gpt-4o-mini-transcribe / gpt-4o-transcribe-diarize), mapped to Muse's transcribe-recordings skill and local whisperx; OpenAI API route needs a user key and is not enabled. |
+| openai-vercel-deploy | OpenAI 官方 vercel-deploy 提炼：preview 优先、框架识别、claimable fallback 及其整包上传风险；无 Vercel 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。 |

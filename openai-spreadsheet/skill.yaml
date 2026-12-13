@@ -1,0 +1,5 @@
+name: "openai-spreadsheet"
+title: "OpenAI Spreadsheet 表格技能（已下架存档）"
+description: "OpenAI 官方 spreadsheet 技能已于 2026-04-16 从 openai/skills 移除、plugins 仓无同名继任；本条为移除前版提炼：openpyxl/pandas 分工、公式纪律、重算缓存与视觉复核、颜色与金融版式约定。Muse 侧主走 documents 技能，本条作补充清单。"
+category: "Documents"
+include_in_prompt: false

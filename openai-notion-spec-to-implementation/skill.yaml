@@ -1,0 +1,5 @@
+name: "openai-notion-spec-to-implementation"
+title: "OpenAI Notion Spec to Implementation 规格转实施（未启用）"
+description: "OpenAI 官方 notion-spec-to-implementation 提炼：把 Notion 规格/PRD 解析为实施计划、1-2 天粒度任务与进度跟踪并互链；Muse 无 Notion 连接器，等价部分走 knowledge_organization+本地计划文件，需账号未启用。"
+category: "Work and knowledge"
+include_in_prompt: false

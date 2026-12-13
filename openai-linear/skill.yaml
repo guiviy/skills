@@ -1,0 +1,5 @@
+name: "openai-linear"
+title: "OpenAI Linear 项目管理（未启用）"
+description: "Linear 已从 openai/skills 迁至 openai/plugins 的 app-backed MCP 插件（无技能文件）；Muse 无连接器，只读公开信息/本地分析边界，需用户账号 OAuth 未启用。"
+category: "Work and knowledge"
+include_in_prompt: false

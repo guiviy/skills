@@ -1,0 +1,5 @@
+name: "openai-sora"
+title: "OpenAI Sora（已下线）— Muse 视频生成映射"
+description: "Historical OpenAI Sora skill status (removed; Sora API shut down 2026-09-24) mapped to Muse native video generation under the user's 10s/clip, 6 clips/round, 1280x720 limits. Do not call the Sora API."
+category: "Media"
+include_in_prompt: false

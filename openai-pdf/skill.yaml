@@ -1,0 +1,5 @@
+name: "openai-pdf"
+title: "OpenAI PDF — 渲染优先的 PDF 工作流（Muse 适配）"
+description: "Render-first PDF workflow from OpenAI's pdf skill: reportlab generation, pdfplumber/pypdf extraction, Poppler page rendering and visual QA before delivery, mapped to Muse's documents skill."
+category: "Work and knowledge"
+include_in_prompt: false

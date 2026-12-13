@@ -1,0 +1,5 @@
+name: "openai-transcribe"
+title: "OpenAI Transcribe — 音频转写与说话人分离（Muse 适配）"
+description: "Audio transcription with optional diarization from OpenAI's transcribe skill (gpt-4o-mini-transcribe / gpt-4o-transcribe-diarize), mapped to Muse's transcribe-recordings skill and local whisperx; OpenAI API route needs a user key and is not enabled."
+category: "Media"
+include_in_prompt: false

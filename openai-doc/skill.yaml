@@ -1,0 +1,5 @@
+name: "openai-doc"
+title: "OpenAI Doc DOCX 处理（Muse 适配）"
+description: "OpenAI 官方 doc 技能（已于 2026-05-01 删除）提炼：python-docx 结构化编辑 + soffice/pdftoppm 渲染逐页检查环；Muse 内映射 documents 技能，已真生成 docx 验收。"
+category: "Documents"
+include_in_prompt: false

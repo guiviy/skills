@@ -1,0 +1,5 @@
+name: "openai-figma"
+title: "OpenAI Figma 设计工作流（未启用）"
+description: "Figma 已迁至 openai/plugins 官方插件包（12 技能 + MCP，Developer Terms/Beta 非开源）；Muse 无连接器，只读/据图实现边界，需用户账号 OAuth 未启用。"
+category: "Design"
+include_in_prompt: false

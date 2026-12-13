@@ -1,0 +1,5 @@
+name: "openai-speech"
+title: "OpenAI Speech 文本转语音（Muse 适配）"
+description: "OpenAI 官方 speech 技能提炼：TTS 单条/批量、指令增强模板与分场景默认；Muse 内优先 spoken_audio/VoiceStudio，原 OpenAI API 路径需用户自备 Key 未启用。"
+category: "Audio and media"
+include_in_prompt: false

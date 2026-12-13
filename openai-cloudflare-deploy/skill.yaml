@@ -1,0 +1,5 @@
+name: "openai-cloudflare-deploy"
+title: "OpenAI Cloudflare Deploy — 产品选型决策树（Muse 适配）"
+description: "Cloudflare product selection decision trees from OpenAI's cloudflare-deploy skill, mapped to the existing custom.cloudflare connector and cloudflare_worker_deploy skill. Selection guidance only; deploys go through the existing connector route."
+category: "Developer tools"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "openai-notion-research-documentation"
+title: "OpenAI Notion 研究成稿"
+description: "OpenAI 官方 notion-research-documentation 提炼：在 Notion 内搜索多源、合成带引用的简报/对比/报告（四格式模板+高级搜索+引用规范）。Muse 有 Notion 连接器但用户账号未启用；未启用时只做公开研究+本地成稿，启用须用户 OAuth 授权。"
+category: "Work and knowledge"
+include_in_prompt: false

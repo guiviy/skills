@@ -1,0 +1,5 @@
+name: "openai-sentry"
+title: "OpenAI Sentry 只读错误排查"
+description: "OpenAI 官方 sentry 提炼：只读查 issue/event、汇总生产错误（curated 版走 Sentry CLI，plugins 版为自带 API 脚本+token）。Muse 无 Sentry 连接器、用户未启用账号，本条作方法存档；不索要 Key、不跑 curl 管道安装、输出脱敏。"
+category: "Development"
+include_in_prompt: false

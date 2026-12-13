@@ -1,0 +1,5 @@
+name: "openai-notion-meeting-intelligence"
+title: "OpenAI Notion Meeting Intelligence 会议准备（未启用）"
+description: "OpenAI 官方 notion-meeting-intelligence 提炼：从 Notion 拉上下文、按会议类型选模板、生成议程/pre-read 并补研究；Muse 无 Notion 连接器，等价部分走 meeting_follow_up/knowledge_organization，需账号未启用。"
+category: "Work and knowledge"
+include_in_prompt: false

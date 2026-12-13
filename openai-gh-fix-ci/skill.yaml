@@ -1,0 +1,5 @@
+name: "openai-gh-fix-ci"
+title: "OpenAI GH Fix CI 修 PR 失败检查"
+description: "OpenAI 官方 gh-fix-ci 提炼：用 gh 只查 GitHub Actions 失败 check、拉日志摘片段、汇总后出修复计划，用户批准才改代码；外部 CI 只报链接。Muse 侧读 CI 走 GitHub 连接器+本机 gh 脚本，改代码走正常流程须批准。"
+category: "Development"
+include_in_prompt: false

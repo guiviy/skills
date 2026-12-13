@@ -1,0 +1,5 @@
+name: "openai-gh-address-comments"
+title: "OpenAI GH Address Comments 处理 PR 评论"
+description: "OpenAI 官方 gh-address-comments 提炼：用 gh CLI GraphQL 拉当前分支 PR 的对话评论/评审/行内线程，编号汇总后由用户挑要修的再动手；Muse 侧读评论走 GitHub 连接器，回复/改代码须用户确认。"
+category: "Development"
+include_in_prompt: false
