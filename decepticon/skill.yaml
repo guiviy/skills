@@ -1,0 +1,5 @@
+name: "decepticon"
+title: "Decepticon Autonomous Red Team Agent"
+description: "Use only for authorized red-team engagements on owned or explicitly permitted systems to run autonomous attack-chain testing."
+category: "Work and knowledge"
+include_in_prompt: false

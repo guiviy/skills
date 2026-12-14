@@ -1,0 +1,5 @@
+name: "icm_architect"
+title: "ICM Architect Workspace Design"
+description: "Design any process or restructure an existing folder/repo/vault into an ICM workspace where folder structure and markdown carry agent architecture."
+category: "Work and knowledge"
+include_in_prompt: false

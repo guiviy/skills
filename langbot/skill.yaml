@@ -1,0 +1,5 @@
+name: "langbot"
+title: "LangBot Multi-Platform AI Chatbot"
+description: "Deploy AI agents into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps for community, team and customer-service automation."
+category: "Work and knowledge"
+include_in_prompt: false

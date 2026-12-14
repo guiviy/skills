@@ -1,0 +1,5 @@
+name: "context_mode"
+title: "Context Mode Plugin"
+description: "Keep large tool output out of a coding agent's context window with a free local sandbox, SQLite index and ctx_* MCP tools."
+category: "Work and knowledge"
+include_in_prompt: false

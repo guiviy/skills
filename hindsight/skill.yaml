@@ -1,0 +1,5 @@
+name: "hindsight"
+title: "Hindsight Agent Memory"
+description: "Use when building an AI agent that needs long-term learning memory with retain, recall, and reflect operations instead of plain RAG or chat-history recall."
+category: "Work and knowledge"
+include_in_prompt: false

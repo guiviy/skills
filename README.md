@@ -118,3 +118,19 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | openai-spreadsheet | OpenAI 官方 spreadsheet 技能已于 2026-04-16 从 openai/skills 移除、plugins 仓无同名继任；本条为移除前版提炼：openpyxl/pandas 分工、公式纪律、重算缓存与视觉复核、颜色与金融版式约定。Muse 侧主走 documents 技能，本条作补充清单。 |
 | openai-transcribe | Audio transcription with optional diarization from OpenAI's transcribe skill (gpt-4o-mini-transcribe / gpt-4o-transcribe-diarize), mapped to Muse's transcribe-recordings skill and local whisperx; OpenAI API route needs a user key and is not enabled. |
 | openai-vercel-deploy | OpenAI 官方 vercel-deploy 提炼：preview 优先、框架识别、claimable fallback 及其整包上传风险；无 Vercel 连接器、用户站点在 Cloudflare，仅学流程需账号未启用。 |
+| magnitude | Run large open GGUF/MoE models locally across GPU, RAM and SSD on Mac/PC and connect them to coding agents via an OpenAI-compatible API. |
+| icm-architect | Design any process or restructure an existing folder/repo/vault into an ICM workspace where folder structure and markdown carry agent architecture. |
+| langbot | Deploy AI agents into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps for community, team and customer-service automation. |
+| context-mode | Keep large tool output out of a coding agent's context window with a free local sandbox, SQLite index and ctx_* MCP tools. |
+| basalt | Use when running large MoE LLMs locally on NVIDIA Blackwell GPUs with an OpenAI/Anthropic-compatible server. |
+| decepticon | Use only for authorized red-team engagements on owned or explicitly permitted systems to run autonomous attack-chain testing. |
+| strata | Use when running powerful LLMs locally on desktop or terminal and connecting coding tools via OpenAI/Anthropic-compatible APIs. |
+| worldmonitor | Use when monitoring real-time global news, geopolitics, finance, and infrastructure via web, terminal, CLI, SDK, or MCP. |
+| openworker | Use when evaluating or setting up a local-first desktop AI coworker or building agentic desktop/web apps with the OpenWorker harness SDK. |
+| locally-uncensored | Use when setting up an all-in-one local desktop AI studio for chat, images, video, and a coding agent without Docker or terminal setup. |
+| infisical | Use when managing application secrets, certificates, keys, privileged access, secret scanning, or AI agent credential access with Infisical. |
+| unsloth | Use when running or fine-tuning LLMs and diffusion models locally with Unsloth Desktop, Studio, or Core, including LoRA/QLoRA and GGUF export. |
+| opencli | Use when an AI agent or human needs to operate websites through a logged-in Chrome via deterministic CLI commands and 170+ built-in site adapters. |
+| hindsight | Use when building an AI agent that needs long-term learning memory with retain, recall, and reflect operations instead of plain RAG or chat-history recall. |
+| omlx | Use when serving local LLMs, VLMs, embeddings, or rerankers on Apple Silicon with continuous batching and tiered KV caching via an OpenAI/Anthropic-compatible API. |
+| archify | Use when turning a system, workflow, repository, question, or plan into an interactive self-contained HTML diagram or one-page explainer via an AI agent skill. |

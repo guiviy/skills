@@ -1,0 +1,5 @@
+name: "opencli"
+title: "OpenCLI Browser Automation"
+description: "Use when an AI agent or human needs to operate websites through a logged-in Chrome via deterministic CLI commands and 170+ built-in site adapters."
+category: "Work and knowledge"
+include_in_prompt: false

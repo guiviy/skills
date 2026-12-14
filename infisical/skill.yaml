@@ -1,0 +1,5 @@
+name: "infisical"
+title: "Infisical Secrets and Security Infrastructure"
+description: "Use when managing application secrets, certificates, keys, privileged access, secret scanning, or AI agent credential access with Infisical."
+category: "Work and knowledge"
+include_in_prompt: false

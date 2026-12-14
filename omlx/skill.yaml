@@ -1,0 +1,5 @@
+name: "omlx"
+title: "oMLX Local LLM Server for Mac"
+description: "Use when serving local LLMs, VLMs, embeddings, or rerankers on Apple Silicon with continuous batching and tiered KV caching via an OpenAI/Anthropic-compatible API."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "magnitude"
+title: "Magnitude Local Inference Engine"
+description: "Run large open GGUF/MoE models locally across GPU, RAM and SSD on Mac/PC and connect them to coding agents via an OpenAI-compatible API."
+category: "Work and knowledge"
+include_in_prompt: false

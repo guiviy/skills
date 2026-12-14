@@ -1,0 +1,5 @@
+name: "basalt"
+title: "Basalt Local LLM Inference Engine"
+description: "Use when running large MoE LLMs locally on NVIDIA Blackwell GPUs with an OpenAI/Anthropic-compatible server."
+category: "Work and knowledge"
+include_in_prompt: false

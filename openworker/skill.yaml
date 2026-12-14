@@ -1,0 +1,5 @@
+name: "openworker"
+title: "OpenWorker Desktop Agent and Harness SDK"
+description: "Use when evaluating or setting up a local-first desktop AI coworker or building agentic desktop/web apps with the OpenWorker harness SDK."
+category: "Work and knowledge"
+include_in_prompt: false

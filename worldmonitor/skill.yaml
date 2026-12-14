@@ -1,0 +1,5 @@
+name: "worldmonitor"
+title: "World Monitor Global Intelligence Dashboard"
+description: "Use when monitoring real-time global news, geopolitics, finance, and infrastructure via web, terminal, CLI, SDK, or MCP."
+category: "Work and knowledge"
+include_in_prompt: false

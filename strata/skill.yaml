@@ -1,0 +1,5 @@
+name: "strata"
+title: "Strata Local AI Desktop and Terminal App"
+description: "Use when running powerful LLMs locally on desktop or terminal and connecting coding tools via OpenAI/Anthropic-compatible APIs."
+category: "Work and knowledge"
+include_in_prompt: false

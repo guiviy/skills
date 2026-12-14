@@ -1,0 +1,5 @@
+name: "unsloth"
+title: "Unsloth Local Model Running and Fine-Tuning"
+description: "Use when running or fine-tuning LLMs and diffusion models locally with Unsloth Desktop, Studio, or Core, including LoRA/QLoRA and GGUF export."
+category: "Work and knowledge"
+include_in_prompt: false

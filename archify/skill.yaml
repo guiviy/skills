@@ -1,0 +1,5 @@
+name: "archify"
+title: "Archify Interactive Diagrams"
+description: "Use when turning a system, workflow, repository, question, or plan into an interactive self-contained HTML diagram or one-page explainer via an AI agent skill."
+category: "Work and knowledge"
+include_in_prompt: false
