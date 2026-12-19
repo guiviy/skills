@@ -134,3 +134,4 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | hindsight | Use when building an AI agent that needs long-term learning memory with retain, recall, and reflect operations instead of plain RAG or chat-history recall. |
 | omlx | Use when serving local LLMs, VLMs, embeddings, or rerankers on Apple Silicon with continuous batching and tiered KV caching via an OpenAI/Anthropic-compatible API. |
 | archify | Use when turning a system, workflow, repository, question, or plan into an interactive self-contained HTML diagram or one-page explainer via an AI agent skill. |
+| gemini-api-cli | Use when an agent with shell access should call the Gemini API for text, image, TTS, music, video, document/media analysis, transcription, or background managed agents via Google's official gemini-api CLI. |

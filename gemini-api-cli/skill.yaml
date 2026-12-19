@@ -1,0 +1,5 @@
+name: "gemini-api-cli"
+title: "Gemini API CLI for Agents"
+description: "Use when an agent with shell access should call the Gemini API for text, image, TTS, music, video, document/media analysis, transcription, or background managed agents via Google's official gemini-api CLI."
+category: "Work and knowledge"
+include_in_prompt: false
