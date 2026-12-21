@@ -1,0 +1,5 @@
+name: "argus_windows_task_manager"
+title: "Argus Windows Task Manager"
+description: "Fast modern Windows task manager built with Rust and GPUI Kit, with 30-day resource history, file/port troubleshooting, hardware sensors, and optional read-only MCP access for local AI clients."
+category: "Work and knowledge"
+include_in_prompt: false

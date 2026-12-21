@@ -1,0 +1,5 @@
+name: "kronos"
+title: "Kronos Financial Market Foundation Model"
+description: "Open-source decoder-only foundation models for financial candlestick (OHLCV) forecasting and fine-tuning research; research model, not investment advice."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "libredesk"
+title: "LibreDesk Self-Hosted Support Desk"
+description: "Self-host an open-source customer support desk in a single binary for email, live chat and WhatsApp, with help center, AI assistant, automations, SLA and CSAT."
+category: "Work and knowledge"
+include_in_prompt: false

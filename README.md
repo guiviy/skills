@@ -135,3 +135,13 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | omlx | Use when serving local LLMs, VLMs, embeddings, or rerankers on Apple Silicon with continuous batching and tiered KV caching via an OpenAI/Anthropic-compatible API. |
 | archify | Use when turning a system, workflow, repository, question, or plan into an interactive self-contained HTML diagram or one-page explainer via an AI agent skill. |
 | gemini-api-cli | Use when an agent with shell access should call the Gemini API for text, image, TTS, music, video, document/media analysis, transcription, or background managed agents via Google's official gemini-api CLI. |
+| openai-plugins | Repository-level index of OpenAI's curated Codex plugin examples: structure, marketplace files, highlighted plugin categories, and migration from the deprecated openai/skills repo. |
+| claude-code-best-practice | Course-style reference aggregating Claude Code concepts, development and cross-model workflows, skill/agent collections, and 84 sourced tips, from vibe coding to agentic engineering. |
+| argus | Fast modern Windows task manager built with Rust and GPUI Kit, with 30-day resource history, file/port troubleshooting, hardware sensors, and optional read-only MCP access for local AI clients. |
+| cinetic | Motion-design skill for coding agents that turns a brief into a cinematic launch, demo, or explainer film with music and editable source code, rendered locally. |
+| libredesk | Self-host an open-source customer support desk in a single binary for email, live chat and WhatsApp, with help center, AI assistant, automations, SLA and CSAT. |
+| gemini-skills | Install Google's Gemini API agent skills (API dev, CLI, embeddings RAG, Live API, Omni Flash video, Genie world) into Claude Code, Cursor, Codex, Antigravity and other coding assistants. |
+| hermes-agent | Self-host Nous Research's Hermes Agent with persistent memory, self-created skills, messaging gateway, cron automations and subagents, using any model provider. |
+| kronos | Open-source decoder-only foundation models for financial candlestick (OHLCV) forecasting and fine-tuning research; research model, not investment advice. |
+| mattpocock-skills | Small composable coding-agent skills for requirement alignment, shared domain language, TDD, debugging and codebase architecture, installable across major agents. |
+| hentai-park | Cross-platform adult-content client (18+ only) for unified search, reading/playback, favorites, offline downloads and privacy controls over third-party sources. |

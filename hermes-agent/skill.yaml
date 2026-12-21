@@ -1,0 +1,5 @@
+name: "hermes_agent"
+title: "Hermes Agent Self-Improving AI Agent"
+description: "Self-host Nous Research's Hermes Agent with persistent memory, self-created skills, messaging gateway, cron automations and subagents, using any model provider."
+category: "Work and knowledge"
+include_in_prompt: false

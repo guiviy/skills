@@ -1,0 +1,5 @@
+name: "openai_plugins"
+title: "OpenAI Plugins Repository Index"
+description: "Repository-level index of OpenAI's curated Codex plugin examples: structure, marketplace files, highlighted plugin categories, and migration from the deprecated openai/skills repo."
+category: "Work and knowledge"
+include_in_prompt: false

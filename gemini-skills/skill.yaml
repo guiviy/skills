@@ -1,0 +1,5 @@
+name: "gemini_skills"
+title: "Gemini API Skills Collection"
+description: "Install Google's Gemini API agent skills (API dev, CLI, embeddings RAG, Live API, Omni Flash video, Genie world) into Claude Code, Cursor, Codex, Antigravity and other coding assistants."
+category: "Work and knowledge"
+include_in_prompt: false

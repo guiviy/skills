@@ -1,0 +1,5 @@
+name: "mattpocock_skills"
+title: "Matt Pocock Skills for Real Engineers"
+description: "Small composable coding-agent skills for requirement alignment, shared domain language, TDD, debugging and codebase architecture, installable across major agents."
+category: "Work and knowledge"
+include_in_prompt: false

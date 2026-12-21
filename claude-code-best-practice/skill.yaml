@@ -1,0 +1,5 @@
+name: "claude_code_best_practice"
+title: "Claude Code Best Practice"
+description: "Course-style reference aggregating Claude Code concepts, development and cross-model workflows, skill/agent collections, and 84 sourced tips, from vibe coding to agentic engineering."
+category: "Work and knowledge"
+include_in_prompt: false
