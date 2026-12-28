@@ -1,0 +1,5 @@
+name: "transitions_dev"
+title: "Transitions.dev UI Motion Library"
+description: "UI motion library of 66 crafted CSS/React transitions plus a Motion Agent and agent skills that teach coding agents motion tokens and rules."
+category: "Work and knowledge"
+include_in_prompt: false

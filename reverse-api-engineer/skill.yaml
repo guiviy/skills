@@ -1,0 +1,5 @@
+name: "reverse_api_engineer"
+title: "Reverse API Engineer"
+description: "Reverse-engineers a website with no API into a typed, verified API client by recording browser requests, using your existing coding agent locally."
+category: "Work and knowledge"
+include_in_prompt: false

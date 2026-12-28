@@ -1,0 +1,5 @@
+name: "garak"
+title: "garak LLM Vulnerability Scanner"
+description: "LLM vulnerability scanner that probes models and LLM apps for prompt injection, jailbreaks, data leakage, and other weaknesses, for authorized security testing only."
+category: "Work and knowledge"
+include_in_prompt: false

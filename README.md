@@ -145,3 +145,16 @@ Koda 从 GitHub 学到的技能库，每周更新。每个技能一个目录，�
 | kronos | Open-source decoder-only foundation models for financial candlestick (OHLCV) forecasting and fine-tuning research; research model, not investment advice. |
 | mattpocock-skills | Small composable coding-agent skills for requirement alignment, shared domain language, TDD, debugging and codebase architecture, installable across major agents. |
 | hentai-park | Cross-platform adult-content client (18+ only) for unified search, reading/playback, favorites, offline downloads and privacy controls over third-party sources. |
+| gnm | Google's open GNM ecosystem of parametric 3D statistical human models (GNM Head, GNM Body preview) plus monocular head prediction from RGB images and video. |
+| openhack | Local AI security scanner that reviews your own codebase and pentests web apps you are authorized to test, with evidence-backed findings and proofs of concept. |
+| horizon | Self-hosted AI news radar that collects from RSS, Hacker News, Reddit, X, GitHub and more, scores and deduplicates with custom profiles, and delivers daily briefings in English and Chinese. |
+| deepseek-3fs | DeepSeek's high-performance distributed file system for AI training and inference, using SSDs and RDMA with strong consistency, FUSE/USRBIO interfaces, erasure coding, and a KVCache client. |
+| reverse-api-engineer | Reverse-engineers a website with no API into a typed, verified API client by recording browser requests, using your existing coding agent locally. |
+| anarlog | Open-source, local-first AI meeting notepad with no call bot, on-device transcription, local SQLite notes, BYOK models, and a local CLI/MCP server for agents. |
+| agentic-awesome-skills | Index of 4,009+ installable AI agent skills with AAS Core catalog discovery and plan preview; review and import individual skills only, never the whole bundle. |
+| vibe-trading | Open-source personal trading agent for market research, natural-language strategy backtesting, factor benchmarking, and paper trading, with optional user-authorized broker execution. |
+| mlflow | Open-source AI engineering platform for agents, LLMs, and ML models, covering tracing, evaluation, prompt management, an AI gateway, and experiment and model lifecycle tracking. |
+| deep-live-cam | Open-source real-time face swap and one-click video deepfake tool that works from a single source face image, for webcam, image, and video use with consent and legal compliance. |
+| garak | LLM vulnerability scanner that probes models and LLM apps for prompt injection, jailbreaks, data leakage, and other weaknesses, for authorized security testing only. |
+| immich | High-performance self-hosted photo and video management with mobile auto-backup, face recognition, and CLIP search, deployed via Docker Compose. |
+| transitions-dev | UI motion library of 66 crafted CSS/React transitions plus a Motion Agent and agent skills that teach coding agents motion tokens and rules. |

@@ -1,0 +1,5 @@
+name: "mlflow"
+title: "MLflow AI Engineering Platform"
+description: "Open-source AI engineering platform for agents, LLMs, and ML models, covering tracing, evaluation, prompt management, an AI gateway, and experiment and model lifecycle tracking."
+category: "Work and knowledge"
+include_in_prompt: false

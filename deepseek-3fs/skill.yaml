@@ -1,0 +1,5 @@
+name: "deepseek_3fs"
+title: "DeepSeek 3FS Distributed File System"
+description: "DeepSeek's high-performance distributed file system for AI training and inference, using SSDs and RDMA with strong consistency, FUSE/USRBIO interfaces, erasure coding, and a KVCache client."
+category: "Work and knowledge"
+include_in_prompt: false

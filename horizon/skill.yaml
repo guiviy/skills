@@ -1,0 +1,5 @@
+name: "horizon"
+title: "Horizon AI News Radar"
+description: "Self-hosted AI news radar that collects from RSS, Hacker News, Reddit, X, GitHub and more, scores and deduplicates with custom profiles, and delivers daily briefings in English and Chinese."
+category: "Work and knowledge"
+include_in_prompt: false

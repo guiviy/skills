@@ -1,0 +1,5 @@
+name: "deep_live_cam"
+title: "Deep-Live-Cam Real-Time Face Swap"
+description: "Open-source real-time face swap and one-click video deepfake tool that works from a single source face image, for webcam, image, and video use with consent and legal compliance."
+category: "Work and knowledge"
+include_in_prompt: false

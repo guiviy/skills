@@ -1,0 +1,5 @@
+name: "anarlog"
+title: "anarlog Local-First AI Meeting Notepad"
+description: "Open-source, local-first AI meeting notepad with no call bot, on-device transcription, local SQLite notes, BYOK models, and a local CLI/MCP server for agents."
+category: "Work and knowledge"
+include_in_prompt: false

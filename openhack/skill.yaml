@@ -1,0 +1,5 @@
+name: "openhack"
+title: "OpenHack Local AI Pentest Scanner"
+description: "Local AI security scanner that reviews your own codebase and pentests web apps you are authorized to test, with evidence-backed findings and proofs of concept."
+category: "Work and knowledge"
+include_in_prompt: false

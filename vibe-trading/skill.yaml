@@ -1,0 +1,5 @@
+name: "vibe_trading"
+title: "Vibe-Trading Personal Trading Agent"
+description: "Open-source personal trading agent for market research, natural-language strategy backtesting, factor benchmarking, and paper trading, with optional user-authorized broker execution."
+category: "Work and knowledge"
+include_in_prompt: false
